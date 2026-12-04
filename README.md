@@ -591,7 +591,7 @@ Machine-Learning-Projects/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Machine-Learning-Projects.git
+git clone https://github.com/reddymvishnu45-oss/projects.git
 ```
 
 ### 2. Navigate to the Project
@@ -695,6 +695,6 @@ Rather than depending on a single algorithm, I want to understand:
 
 ---
 
-**Author:** Your Name  
-**GitHub:** [Your GitHub Profile](https://github.com/your-username)  
-**LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)    
+**Author:** M Vishnu Vardhan Reddy
+**GitHub:** (https://github.com/reddymvishnu45-oss/projects)  
+**LinkedIn:** (https://www.linkedin.com/in/vishnu-vardhan-2a6360309/)    
